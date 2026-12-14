@@ -5,7 +5,7 @@ Proprietary files for building LineageOS 24.0 for the Redmi Note 13 5G (`gold`).
 | | |
 | --- | --- |
 | Device tree | [android_device_xiaomi_gold](https://github.com/Star-caorui/android_device_xiaomi_gold) |
-| How to build | [local_manifests](https://github.com/Star-caorui/local_manifests) |
+| How to build | [lineageos-gold](https://github.com/Star-caorui/lineageos-gold#building) |
 
 ## Source
 
