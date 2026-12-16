@@ -1950,9 +1950,7 @@ PRODUCT_PACKAGES += \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
     libbluetooth_audio_session_aidl_mtk \
-    libbluetooth_mtk \
     libbluetooth_mtk_pure \
-    libbt-vendor \
     libc++_shared \
     libcam.afhal \
     libcam.chdr \
