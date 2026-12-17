@@ -1941,14 +1941,11 @@ PRODUCT_PACKAGES += \
     libaudiodcrflt_vendor \
     libaudiofmtconv \
     libaudioloudc \
-    libaudiopolicyconfigxml_mtk_vendor \
     libaudioprimarydevicehalifclient \
-    libaudiotoolkit_vendor \
     libaurisysdemo \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
     libbluetooth_audio_session_aidl_mtk \
-    libbluetooth_mtk_pure \
     libc++_shared \
     libcam.afhal \
     libcam.chdr \
@@ -2187,7 +2184,6 @@ PRODUCT_PACKAGES += \
     libmtktinyxml \
     libmtkutils \
     libmvpu_wrapper \
-    libnbaio_mono \
     libneuralnetworks_sl_driver_mtk_legacy_prebuilt \
     libneuron_adapter_mgvi \
     libneuron_runtime.6 \
