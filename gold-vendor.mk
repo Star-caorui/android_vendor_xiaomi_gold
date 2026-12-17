@@ -566,7 +566,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.3-service.rc \
-    vendor/xiaomi/gold/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
@@ -589,7 +588,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/tee-supplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee-supplicant.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
-    vendor/xiaomi/gold/proprietary/vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-default-service-dax.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms-service.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
     vendor/xiaomi/gold/proprietary/vendor/etc/le_audio_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/le_audio_codec_capabilities.xml \
@@ -2022,22 +2020,13 @@ PRODUCT_PACKAGES += \
     libchromanr \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
-    libcodec2-v35 \
-    libcodec2_aidl-v35 \
     libcodec2_fsr \
-    libcodec2_hal_common-v35 \
-    libcodec2_hidl@1.0-v35 \
-    libcodec2_hidl@1.1-v35 \
-    libcodec2_hidl@1.2-v35 \
-    libcodec2_hidl_plugin-v35 \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
     libcodec2_soft_ac4dec \
-    libcodec2_soft_common-v35 \
     libcodec2_soft_ddpdec \
     libcodec2_store_dolby \
-    libcodec2_vndk-v35 \
     libcodec2_vpp_fa_plugin \
     libcodec2_vpp_mi_plugin \
     libcodec2_vpp_qt_plugin \
@@ -2217,16 +2206,11 @@ PRODUCT_PACKAGES += \
     librilfusion \
     librt_extamp_intf \
     libsensor_custom \
-    libsfplugin_ccodec_utils-v35 \
     libsilkybrightnesscore \
     libspatializerparamstorage \
     libspeech_enh_lib \
     libspeechparser_vendor \
     libssccalapi \
-    libstagefright_aidl_bufferpool2-v35 \
-    libstagefright_bufferpool@2.0.1-v35 \
-    libstagefright_bufferqueue_helper-v35 \
-    libstagefright_foundation-v35 \
     libstereoinfoaccessor_vsdof \
     libstorage_otp \
     libswtcc \
@@ -2399,9 +2383,7 @@ PRODUCT_PACKAGES += \
     manifest_allocator.xml \
     manifest_apuware_utils_aidl.xml \
     manifest_hwcomposer.xml \
-    manifest_media_c2_default.xml \
     mapper.mediatek.xml \
-    vendor.dolby.media.c2-default-service-dax.xml \
     manifest_iron_gl.xml \
     manifest_iron_p_gl.xml \
     batterysecret \
@@ -2415,7 +2397,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-service.mediatek \
     android.hardware.graphics.allocator-V2-service-mediatek \
     android.hardware.graphics.composer@3.3-service \
-    android.hardware.media.c2-mediatek \
     android.hardware.neuralnetworks-shim-service-mtk-legacy \
     android.hardware.nfc-service-st \
     android.hardware.secure_element@1.2-service-mediatek \
@@ -2423,7 +2404,6 @@ PRODUCT_PACKAGES += \
     camerahalserver \
     mtkfusionrild \
     vendor.dolby.dms.service \
-    vendor.dolby.media.c2-default-service-dax \
     vendor.mediatek.hardware.mms-service \
     vendor.mediatek.hardware.pq_aidl-service \
     vtservice_aidl \
