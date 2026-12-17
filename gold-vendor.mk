@@ -1119,7 +1119,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-V2-mediatek \
     android.hardware.soundtrigger3-impl \
     audio.primary.mt6833 \
-    audio.r_submix.mt6833 \
     awinic.audio.effect \
     fingerprint.fpc.default \
     fingerprint.goodix.default \
@@ -2192,7 +2191,6 @@ PRODUCT_PACKAGES += \
     libnputils \
     libnvram \
     libnvram_sec \
-    libnxp_extamp_intf \
     liboemcrypto \
     libpqframework \
     libpqparamparser \
@@ -2200,7 +2198,6 @@ PRODUCT_PACKAGES += \
     libratconfig \
     librgbwlightsensor \
     librilfusion \
-    librt_extamp_intf \
     libsensor_custom \
     libsilkybrightnesscore \
     libspatializerparamstorage \
