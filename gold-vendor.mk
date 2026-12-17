@@ -2077,7 +2077,6 @@ PRODUCT_PACKAGES += \
     libmisight \
     libmisound \
     libmmagent \
-    libmnetlink_v104 \
     libmnl_mtk \
     libmorpho_HdrChecker \
     libmorpho_ImageRefiner \
