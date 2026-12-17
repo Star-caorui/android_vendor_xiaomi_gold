@@ -2189,7 +2189,6 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     libnputils \
     libnvram \
-    libnvram_sec \
     liboemcrypto \
     libpqframework \
     libpqparamparser \
