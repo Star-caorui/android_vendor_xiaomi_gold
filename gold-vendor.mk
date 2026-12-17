@@ -996,9 +996,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/gold/proprietary/vendor/etc/virtual-spn-conf-by-imsi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-imsi.xml \
     vendor/xiaomi/gold/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     vendor/xiaomi/gold/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
-    vendor/xiaomi/gold/proprietary/vendor/firmware/Conf_MultipleTest_CSOT.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/Conf_MultipleTest_CSOT.ini \
-    vendor/xiaomi/gold/proprietary/vendor/firmware/Conf_MultipleTest_CSOT_mask0x01.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/Conf_MultipleTest_CSOT_mask0x01.ini \
-    vendor/xiaomi/gold/proprietary/vendor/firmware/Conf_MultipleTest_TianMa.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/Conf_MultipleTest_TianMa.ini \
     vendor/xiaomi/gold/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin \
     vendor/xiaomi/gold/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin \
     vendor/xiaomi/gold/proprietary/vendor/firmware/WMT_SOC.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/WMT_SOC.cfg \
@@ -1010,7 +1007,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/gold/proprietary/vendor/firmware/focaltech_ts_fw_CSOT_mask0x01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_ts_fw_CSOT_mask0x01.bin \
     vendor/xiaomi/gold/proprietary/vendor/firmware/focaltech_ts_fw_TianMa.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_ts_fw_TianMa.bin \
     vendor/xiaomi/gold/proprietary/vendor/firmware/goodix_cfg_group.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_cfg_group.bin \
-    vendor/xiaomi/gold/proprietary/vendor/firmware/goodix_test_limits_255_TM.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_test_limits_255_TM.csv \
     vendor/xiaomi/gold/proprietary/vendor/firmware/gt9916r_ts_fw_tm.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916r_ts_fw_tm.bin \
     vendor/xiaomi/gold/proprietary/vendor/firmware/lib3a.ccu:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu \
     vendor/xiaomi/gold/proprietary/vendor/firmware/mt6631_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_coeff.bin \
