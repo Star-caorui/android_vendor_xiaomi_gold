@@ -2346,10 +2346,10 @@ PRODUCT_PACKAGES += \
     ImsService \
     MtkGbaService \
     MtkTelephonyAssist \
-    mediatek-ims-base \
-    mediatek-telephony-base \
     com.android.hotwordenrollment.common.util \
+    mediatek-ims-base \
     mediatek-ims-extension-plugin \
+    mediatek-telephony-base \
     CommandService.xml \
     android.hardware.audio.effect.service-aidl.xml \
     android.hardware.audio.service-aidl.mediatek.xml \
@@ -2405,5 +2405,5 @@ PRODUCT_PACKAGES += \
     vtservice
 
 PRODUCT_BOOT_JARS += \
-    mediatek-ims-base \
-    mediatek-telephony-base
+    system_ext:mediatek-ims-base \
+    system_ext:mediatek-telephony-base
