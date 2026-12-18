@@ -2350,6 +2350,7 @@ PRODUCT_PACKAGES += \
     manifest_apuware_utils_aidl.xml \
     manifest_hwcomposer.xml \
     mapper.mediatek.xml \
+    STFlashTool \
     batterysecret \
     ccci_mdinit \
     ccci_rpcd \
