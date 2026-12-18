@@ -37218,24 +37218,6 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "manifest_iron_gl.xml",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/vintf/manifest_iron_gl.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_iron_p_gl.xml",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/vintf/manifest_iron_p_gl.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
-    device_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "batterysecret",
     owner: "xiaomi",

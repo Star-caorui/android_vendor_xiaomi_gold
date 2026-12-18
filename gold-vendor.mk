@@ -7,22 +7,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/gold/proprietary/odm/etc/camera/camerabooster.json:$(TARGET_COPY_OUT_ODM)/etc/camera/camerabooster.json \
-    vendor/xiaomi/gold/proprietary/odm/etc/init/iron_gl/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_ODM)/etc/init/iron_gl/android.hardware.secure_element@1.2-service-mediatek.rc \
-    vendor/xiaomi/gold/proprietary/odm/etc/init/iron_gl/init.stnfc.rc:$(TARGET_COPY_OUT_ODM)/etc/init/iron_gl/init.stnfc.rc \
-    vendor/xiaomi/gold/proprietary/odm/etc/init/iron_gl/nfc-service-st.rc:$(TARGET_COPY_OUT_ODM)/etc/init/iron_gl/nfc-service-st.rc \
-    vendor/xiaomi/gold/proprietary/odm/etc/init/iron_p_gl/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_ODM)/etc/init/iron_p_gl/android.hardware.secure_element@1.2-service-mediatek.rc \
-    vendor/xiaomi/gold/proprietary/odm/etc/init/iron_p_gl/init.stnfc.rc:$(TARGET_COPY_OUT_ODM)/etc/init/iron_p_gl/init.stnfc.rc \
-    vendor/xiaomi/gold/proprietary/odm/etc/init/iron_p_gl/nfc-service-st.rc:$(TARGET_COPY_OUT_ODM)/etc/init/iron_p_gl/nfc-service-st.rc \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_gl/android.hardware.nfc.hce.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_gl/android.hardware.nfc.hce.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_gl/android.hardware.nfc.hcef.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_gl/android.hardware.nfc.hcef.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_gl/android.hardware.nfc.uicc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_gl/android.hardware.nfc.uicc.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_gl/android.hardware.nfc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_gl/android.hardware.nfc.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_gl/android.hardware.se.omapi.uicc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_gl/android.hardware.se.omapi.uicc.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.hce.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_p_gl/android.hardware.nfc.hce.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.hcef.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_p_gl/android.hardware.nfc.hcef.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.uicc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_p_gl/android.hardware.nfc.uicc.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_p_gl/android.hardware.nfc.xml \
-    vendor/xiaomi/gold/proprietary/odm/etc/permissions/sku_iron_p_gl/android.hardware.se.omapi.uicc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_iron_p_gl/android.hardware.se.omapi.uicc.xml \
     vendor/xiaomi/gold/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/xiaomi/gold/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/xiaomi/gold/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
@@ -2366,8 +2350,6 @@ PRODUCT_PACKAGES += \
     manifest_apuware_utils_aidl.xml \
     manifest_hwcomposer.xml \
     mapper.mediatek.xml \
-    manifest_iron_gl.xml \
-    manifest_iron_p_gl.xml \
     batterysecret \
     ccci_mdinit \
     ccci_rpcd \
