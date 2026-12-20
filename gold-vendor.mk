@@ -1005,9 +1005,13 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/gold/proprietary/vendor/mitee/ta/f13010e0-2ae1-11e5-896a0002a5d5c51d.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/f13010e0-2ae1-11e5-896a0002a5d5c51d.ta
 
 PRODUCT_PACKAGES += \
+    APUWareUtilsAidlServer \
     AVCSecureVdecCA \
     HEVCSecureVdecCA \
     VP9SecureVdecCA \
+    android.hardware.audio.core-impl-mediatek \
+    android.hardware.bluetooth.audio-impl-mediatek \
+    android.hardware.security.keymint-V3-ndk-prebuilt \
     arm.graphics-V5-ndk \
     libGLES_mali \
     libGLES_meow \
@@ -1015,54 +1019,6 @@ PRODUCT_PACKAGES += \
     libMEOW_gift \
     libMEOW_qt \
     libMEOW_trace \
-    mapper.mediatek \
-    vulkan.mali \
-    libAVCSecureVencCA \
-    libDefaultFpsActor \
-    libFrameRecord \
-    libNoFpsActor \
-    libOpenCL \
-    libaal_key \
-    libaal_sec \
-    libaiselector \
-    libappgamepq \
-    libbwc \
-    libdpframework \
-    libdre \
-    libfgauge_gm30 \
-    libgamehdr \
-    libged \
-    libgpu_aux \
-    libgpud \
-    libgralloc_extra \
-    libgralloc_metadata \
-    libgralloctypes_mtk \
-    libgz_gp_client \
-    libgz_uree \
-    libhdrvideo \
-    libmml \
-    libmtcloader \
-    libmtk_drvb \
-    libpcdbi \
-    libpcdmr \
-    libpq_cust_base \
-    libpq_sec \
-    libpqhdrmetaparser \
-    libpqsharememory \
-    libpqtuning \
-    libscltm \
-    libsdrparser \
-    libvcodec_oal \
-    vendor.mediatek.hardware.mmagent-V1-ndk \
-    vendor.mediatek.hardware.mms-V1-ndk \
-    vendor.mediatek.hardware.pq_aidl-V2-ndk \
-    libvcodec_utility_v3a \
-    libvcodecdrv_v3a \
-    libvpudv3a_vcodec \
-    APUWareUtilsAidlServer \
-    android.hardware.audio.core-impl-mediatek \
-    android.hardware.bluetooth.audio-impl-mediatek \
-    android.hardware.security.keymint-V3-ndk-prebuilt \
     gc16b3_aac_front_mipi_raw_IdxMgr \
     gc16b3_aac_front_mipi_raw_cn_IdxMgr \
     gc16b3_aac_front_mipi_raw_cn_tuning \
@@ -1083,6 +1039,7 @@ PRODUCT_PACKAGES += \
     fingerprint.goodix.default \
     gps.default \
     hwcomposer.mt6833 \
+    mapper.mediatek \
     sensors.mt6833 \
     sound_trigger.primary.default \
     vendor.mediatek.hardware.audio-impl \
@@ -1094,6 +1051,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-impl \
     vendor.mediatek.hardware.videotelephony-impl \
     vendor.xiaomi.sensor.citsensorservice@1.1-impl \
+    vulkan.mali \
     lib3a.ae.core \
     lib3a.ae \
     lib3a.ae.stat \
@@ -1115,10 +1073,15 @@ PRODUCT_PACKAGES += \
     lib3a.n3d3a \
     lib3a.sensors.color \
     lib3a.sensors.flicker \
+    libAVCSecureVencCA \
     libDR \
+    libDefaultFpsActor \
+    libFrameRecord \
     libJpgEncPipe \
     libMiVideoFilter \
     libMtkSpeechEnh \
+    libNoFpsActor \
+    libOpenCL \
     libSQLiteModule_VER_ALL \
     libSonyIMX230PdafLibrary \
     libSonyIMX230PdafLibraryWrapper \
@@ -1135,18 +1098,22 @@ PRODUCT_PACKAGES += \
     libaaa_ltm \
     libaaa_ltmx \
     libaal_cust \
+    libaal_key \
+    libaal_sec \
     libaalservice \
     libaiawb_moon \
     libaiawb_moon_model \
     libaiawb_p1ggm \
     libaiawb_sun \
     libaiawb_sun_model \
+    libaiselector \
     libanc_dc_base \
     libanc_fullhdr \
     libanc_night \
     libanc_night_preview \
     libanc_single_bokeh \
     libanc_single_rt_bokeh \
+    libappgamepq \
     libapu_mdw \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
@@ -1165,6 +1132,7 @@ PRODUCT_PACKAGES += \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
     libbluetooth_audio_session_aidl_mtk \
+    libbwc \
     libc++_shared \
     libcam.afhal \
     libcam.chdr \
@@ -1260,6 +1228,8 @@ PRODUCT_PACKAGES += \
     libdlbdsservice \
     libdlbpreg \
     libdmshal \
+    libdpframework \
+    libdre \
     libeffecthal.base \
     libfeature.face \
     libfeature.stereo.provider \
@@ -1270,13 +1240,24 @@ PRODUCT_PACKAGES += \
     libfeature_lmv \
     libfeature_rss \
     libfeatureiodrv_mem \
+    libfgauge_gm30 \
     libfile_op \
     libforkexecwrap \
     libformatter_mtk \
+    libgamehdr \
+    libged \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
+    libgpu_aux \
+    libgpud \
     libgpudataproducer \
+    libgralloc_extra \
+    libgralloc_metadata \
+    libgralloctypes_mtk \
+    libgz_gp_client \
+    libgz_uree \
+    libhdrvideo \
     libheichal \
     libhfmanager \
     libhfmanagerwrapper \
@@ -1303,6 +1284,7 @@ PRODUCT_PACKAGES += \
     libmisight \
     libmisound \
     libmmagent \
+    libmml \
     libmnl_mtk \
     libmorpho_HdrChecker \
     libmorpho_ImageRefiner \
@@ -1313,8 +1295,10 @@ PRODUCT_PACKAGES += \
     libmpbase \
     libmsbc_mtk \
     libmsnr \
+    libmtcloader \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
+    libmtk_drvb \
     libmtkcam.atmseventmgr \
     libmtkcam.debugwrapper \
     libmtkcam.eventcallback \
@@ -1410,12 +1394,21 @@ PRODUCT_PACKAGES += \
     libnputils \
     libnvram \
     liboemcrypto \
+    libpcdbi \
+    libpcdmr \
+    libpq_cust_base \
+    libpq_sec \
     libpqframework \
+    libpqhdrmetaparser \
     libpqparamparser \
+    libpqsharememory \
+    libpqtuning \
     libpqxmlparser \
     libratconfig \
     librgbwlightsensor \
     librilfusion \
+    libscltm \
+    libsdrparser \
     libsensor_custom \
     libsilkybrightnesscore \
     libspatializerparamstorage \
@@ -1431,7 +1424,10 @@ PRODUCT_PACKAGES += \
     libthha \
     libtrm \
     libudf \
+    libvcodec_oal \
+    libvcodec_utility_v3a \
     libvcodecdrv_header_stub \
+    libvcodecdrv_v3a \
     libvia-ril \
     libviamipc-ril \
     libvow_ap_test_aa \
@@ -1451,6 +1447,7 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_vaca_nn \
     libvow_comp_test \
     libvpu5 \
+    libvpudv3a_vcodec \
     libwa_rtdof \
     libwpfa \
     libwvkeybox \
@@ -1516,8 +1513,10 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.gnss-V2-ndk \
     vendor.mediatek.hardware.lbs-V1-ndk \
+    vendor.mediatek.hardware.mmagent-V1-ndk \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
+    vendor.mediatek.hardware.mms-V1-ndk \
     vendor.mediatek.hardware.mtkradioex.assist-V2-ndk \
     vendor.mediatek.hardware.mtkradioex.atci-V1-ndk \
     vendor.mediatek.hardware.mtkradioex.cap-V1-ndk \
@@ -1549,6 +1548,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.7 \
     vendor.mediatek.hardware.pq@2.8 \
     vendor.mediatek.hardware.pq@2.9 \
+    vendor.mediatek.hardware.pq_aidl-V2-ndk \
     vendor.mediatek.hardware.pq_aidl-V4-ndk \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
     vendor.mediatek.hardware.videotelephony-V1-ndk_vendor \
@@ -1599,7 +1599,6 @@ PRODUCT_PACKAGES += \
     batterysecret \
     ccci_mdinit \
     ccci_rpcd \
-    fuelgauged \
     fuelgauged_nvram \
     gsm0710muxd \
     android.hardware.audio.service-aidl.mediatek \
